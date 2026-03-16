@@ -1,0 +1,18 @@
+# Core LangChain
+langchain==0.3.14
+langchain-core==0.3.29
+
+# OpenAI SDK — used for BOTH OpenAI and GitHub Models
+# (GitHub Models is OpenAI-API-compatible)
+langchain-openai==0.2.14
+openai==1.59.6
+
+# Data + Excel
+pandas==2.2.3
+openpyxl==3.1.5
+numpy==2.2.3
+
+# Utilities
+pydantic==2.10.4
+python-dotenv==1.0.1
+tqdm==4.67.1
